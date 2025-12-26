@@ -1,3 +1,7 @@
 {
-  "ok": true
+  "status": true,
+  "keys": {
+    "LethaHack-30D-12": "2026-01-25",
+    "Deneme-7D-01": "2026-01-02"
+  }
 }
